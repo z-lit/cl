@@ -1,0 +1,45 @@
+AI-Driven Crown Liquidity Strategy Results
+==================================================
+Total Return: -77.15%
+Total Trades: 79
+Win Rate: 6.3%
+Sharpe Ratio: -775.11
+Max Drawdown: -77.15%
+
+Full Results:
+Start                     2025-07-20 18:00...
+End                       2025-09-17 20:30...
+Duration                     59 days 02:30:00
+Exposure Time [%]                     9.55027
+Equity Final [$]                      22845.3
+Equity Peak [$]                      100000.0
+Commissions [$]                       73984.7
+Return [%]                           -77.1547
+Buy & Hold Return [%]                 5.60081
+Return (Ann.) [%]                   -99.93213
+Volatility (Ann.) [%]                 0.12893
+CAGR [%]                            -99.81544
+Sharpe Ratio                       -775.11481
+Sortino Ratio                        -0.79602
+Calmar Ratio                         -1.29522
+Alpha [%]                           -77.90827
+Beta                                  0.13455
+Max. Drawdown [%]                    -77.1547
+Avg. Drawdown [%]                    -77.1547
+Max. Drawdown Duration       58 days 11:50:00
+Avg. Drawdown Duration       58 days 11:50:00
+# Trades                                   79
+Win Rate [%]                          6.32911
+Best Trade [%]                         0.0314
+Worst Trade [%]                      -0.46472
+Avg. Trade [%]                       -0.41702
+Max. Trade Duration           0 days 18:10:00
+Avg. Trade Duration           0 days 01:12:00
+Profit Factor                         0.00423
+Expectancy [%]                       -0.41693
+SQN                                  -27.1077
+Kelly Criterion                     -14.98239
+_strategy                 CrownLiquiditySt...
+_equity_curve                             ...
+_trades                       Size  EntryB...
+dtype: object

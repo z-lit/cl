@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+backtesting
+matplotlib
+mplfinance
+yfinance
+numpy
